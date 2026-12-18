@@ -241,7 +241,7 @@ export const contact = {
   heading: "Let's make some music.",
   body: "Thank you for stopping by! Whether you have a question, an opportunity, or want to collaborate, I'd love to hear from you.",
   // TODO: Lilly's real details
-  email: "ms.brooks.music27@gmail.com",
+  email: "lillian.brooks.music@gmail.com",
   details: [
     { label: "Based in", value: "Ohio" },
     { label: "Studying", value: "Music education, conducting" },
